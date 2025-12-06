@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-gradient-to-br from-slate-50 via-blue-50 to-green-50 text-base-content;
+  background-attachment: fixed;
+}
+
+/* Premium gradient backgrounds */
+.bg-premium-gradient {
+  @apply bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900;
+}
+
+.bg-luxury-light {
+  @apply bg-gradient-to-br from-slate-50 via-blue-50 to-purple-50;
+}
+
+.card-premium {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300;
+}
+
+.btn-modern {
+  @apply transition-all duration-300 hover:scale-105 active:scale-95;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gradient-to-b from-blue-500 to-purple-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply from-blue-600 to-purple-700;
+}
+
+/* Hide scrollbar for specific elements */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
